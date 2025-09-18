@@ -1,3 +1,6 @@
+Put this file under root directory:
+[docker-compose.yml](https://gist.github.com/fajarb/1c412cf5b8ac8b7506c575f457ff57a7)
+
 Put this file under backend directory:
 - [backend/Dockerfile](https://gist.github.com/fajarb/c36b0b30db159eefbfb6246a630e6b2d)
 
